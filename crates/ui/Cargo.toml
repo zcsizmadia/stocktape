@@ -16,10 +16,10 @@ stocktape-layout.workspace = true
 stocktape-skin.workspace = true
 stocktape-strategies.workspace = true
 tiny-skia.workspace = true
-eframe = "0.37"
+eframe = "0.38"
 
 [dev-dependencies]
-egui_kittest = "0.37"
+egui_kittest = "0.38"
 
 [lints]
 workspace = true
